@@ -3,7 +3,7 @@
 
 package:
   name: r-bb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: edbd5eee5205c13e2bd061a717f4c3a84d9a7a82d0de917a5cc1fd66affffbaa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
